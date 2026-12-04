@@ -53,20 +53,10 @@ Sistema que calcula el precio final de cada artículo por cliente combinando acc
 
 `Python` `Flask` `Playwright` `Upstash Redis` `Vercel` `React Native / Expo` `SQLite`
 
-#### 📦 Gestión de pedidos Supervisión → Gerencia → Logística
+#### 📦 Gestión de pedidos Supervison → Gerencia → Logística MINI OMS
 Web con login por sector: los supervisores cargan pedidos con las promociones vigentes, gerencia las aprueba y administra promociones con vigencia, y logística actualiza los estados de entrega.
 
 `Vercel` `SQLite`
-
-#### 📝 Carga de excepciones por distribuidora · *nuevo*
-Formulario web donde cada distribuidora carga sus excepciones comerciales, más un área admin con login que centraliza todas las cargas y exporta el Excel con el formato exacto del template oficial.
-
-`Vercel` `Neon` `Excel`
-
-#### 🏷️ Generador de etiquetas de precio · *nuevo*
-Web para armar etiquetas de góndola (nombre y precio) en dos tamaños combinables en la misma hoja. Calcula cuántas etiquetas más entran y exporta a PDF listo para imprimir.
-
-`Vercel` `PDF`
 
 #### 📊 Reportes y tableros comerciales
 Webs y automatizaciones que reemplazan planillas armadas a mano: avance de focos del mes por promotor y mesa de supervisión, tendencia de volumen por supervisor contra el mes anterior, consolidación del censo de puntos de venta con comparativa de share por período, y filtro/exportación de tareas de campo cruzado con la cartera de clientes. También armo un reporte antifraude que detecta cuentas compartidas entre puntos de venta.
