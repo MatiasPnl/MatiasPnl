@@ -4,7 +4,7 @@ Analista de datos y desarrollador en Argentina. Trabajo en el área comercial de
 
 🌐 [matiaspun.com](https://matiaspun.com)
 
-**Stack:** Python · Flask · Playwright · Node.js / Express · Next.js · React · Vite · Tailwind · React Native (Expo / EAS) · SQLite · MySQL · PostgreSQL · Neon · Supabase · Vercel · Upstash Redis · Resend · VPS Ubuntu (Hostinger) · Mercado Pago
+**Stack:** Python · Flask · Playwright · Node.js / Express · Next.js · React · Vite · Tailwind · React Native (Expo / EAS) · SQLite · MySQL · PostgreSQL · Neon · Supabase · Vercel · Upstash Redis · Resend 
 
 ---
 
